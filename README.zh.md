@@ -45,6 +45,16 @@ DSH 判断一张图片能否被接受，依据的是浏览器为粘贴的 `File`
 
 验证：往输入框粘贴一张截图，出现缩略图且没有格式报错，即为生效。
 
+### 通过 DSH 插件市场（Discover 页）安装
+
+本仓库同时发布了一个插件市场索引，因此可以不必手动选目录，直接通过 DSH 的 **Discover** 页面发现并安装：
+
+```
+https://raw.githubusercontent.com/wuchengfeng/dsh-paste-image-compat/main/index.json
+```
+
+把这个地址添加为索引来源（Discover 页添加索引来源，或在 profile 补丁中给 `plugin-market` 行配置 `config.indexes`），然后打开 Discover 安装 **粘贴图片格式修复**。该索引已按 DSH 的 `format 1` 规则校验，每个版本都钉住确切的 commit，安装结果可复现。
+
 ### 更新已安装的副本
 
 profile 是以链接方式引用这个目录的，但浏览器会保留页面启动时加载的那一代模块。修改 `client.js` 后，请把 `package.json` 里的 `version` 往上加一位并重新安装（否则插件管理器会报 `already-installed`：先移除 bundle，再重新安装），然后重载页面。

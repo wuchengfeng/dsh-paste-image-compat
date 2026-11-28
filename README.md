@@ -47,6 +47,16 @@ A successful repair is completely silent. The plugin only speaks up when a paylo
 
 Verify: paste a screenshot into the message box. A thumbnail appears and no format error is shown.
 
+### Via the DSH plugin market (Discover)
+
+This repository also publishes a plugin-market index, so the plugin can be found and installed from DSH's **Discover** page instead of a local folder:
+
+```
+https://raw.githubusercontent.com/wuchengfeng/dsh-paste-image-compat/main/index.json
+```
+
+Add that URL as an index source (Discover → manage index sources, or a `plugin-market` row with `config.indexes` in the profile patch), then open Discover and install **Paste image compat**. The index is validated against DSH's `format 1` rules and each version pins an exact commit, so an install is reproducible.
+
 ### Updating an installed copy
 
 The profile links this directory, but the browser keeps the module generation it loaded at page boot. After changing `client.js`, raise `version` in `package.json` and reinstall the bundle (Plugin Manager reports `already-installed` otherwise: remove the bundle, then install it again), then reload the page.
