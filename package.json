@@ -1,0 +1,59 @@
+{
+  "name": "dsh-paste-image-compat",
+  "version": "3.0.0",
+  "type": "module",
+  "description": "Fix \"Only PNG, JPG, WebP, and GIF images are supported\" when pasting screenshots into DeepSeek Harness: repairs TIFF and mislabelled clipboard images into PNG before the composer refuses them.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./lib/*.js": "./lib/*.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "paste",
+    "clipboard",
+    "screenshot",
+    "tiff",
+    "png",
+    "macos"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/wuchengfeng/dsh-paste-image-compat.git"
+  },
+  "homepage": "https://github.com/wuchengfeng/dsh-paste-image-compat#readme",
+  "bugs": {
+    "url": "https://github.com/wuchengfeng/dsh-paste-image-compat/issues"
+  },
+  "author": "wuchengfeng",
+  "engines": {
+    "node": ">=22.19"
+  }
+}
