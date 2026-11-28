@@ -1,5 +1,7 @@
 # dsh-paste-image-compat
 
+English | [中文](README.zh.md)
+
 Fix **“Only PNG, JPG, WebP, and GIF images are supported”** when pasting a screenshot into [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).
 
 A DSH plugin that repairs clipboard images the composer refuses. If you copy a screenshot from an app and paste it into the DSH message box, DSH may reject it with:
