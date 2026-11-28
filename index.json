@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "title": { "en": "DSH community plugins", "zh": "DSH 社区插件" },
+  "description": {
+    "en": "Community-maintained DSH plugins. Add this index in DSH under Plugins → Discover → add index.",
+    "zh": "由社区维护的 DSH 插件索引。在 DSH 的 插件 → Discover → 添加索引 中填入本文件地址即可。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-paste-image-compat",
+      "title": { "en": "Paste image compat", "zh": "粘贴图片格式修复" },
+      "description": {
+        "en": "Fix “Only PNG, JPG, WebP, and GIF images are supported” when pasting screenshots: repairs TIFF and mislabelled clipboard images into PNG before the composer refuses them.",
+        "zh": "修复粘贴截图时提示「仅支持 PNG、JPG、WebP、GIF 格式的图片」：把 TIFF 或类型不匹配的剪贴板图片转成 PNG，再交给输入框。"
+      },
+      "icon": "./icon.svg",
+      "author": "wuchengfeng",
+      "homepage": "https://github.com/wuchengfeng/dsh-paste-image-compat",
+      "repository": { "url": "https://github.com/wuchengfeng/dsh-paste-image-compat" },
+      "versions": [
+        {
+          "version": "3.0.0",
+          "publishTimestamp": 1795838386,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/wuchengfeng/dsh-paste-image-compat",
+            "commit": "a8dc1c7cb508105aa246a04bee10469f6f697ade"
+          }
+        }
+      ]
+    }
+  ]
+}
