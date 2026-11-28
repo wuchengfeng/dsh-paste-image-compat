@@ -93,6 +93,11 @@ There is no build toolchain and no dependency to install: `client.js` is a singl
 
 If you have a DSH source checkout, the durable fix belongs upstream: the composer should decide an image's format from its bytes rather than from the declared media type. Until that ships everywhere, this plugin keeps the paste path usable.
 
+Discussion threads in the DSH repository:
+
+- [Plugin announcement](https://github.com/deepseek-ai/deepseek-harness/discussions/14467) — what it does and how to install it
+- [The underlying bug](https://github.com/deepseek-ai/deepseek-harness/discussions/14468) — repro, root cause, and a suggested fix
+
 ## License
 
 MIT
